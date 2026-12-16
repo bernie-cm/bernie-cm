@@ -5,11 +5,13 @@ You can click the Preview link to take a look at your changes.
 # 👋 Hi, I'm Bernie
 - 🐧 I like Linux, Kubernetes and Python
 - ☁️ I'm passionate about cloud and data engineering, backend programming, and DevOps
-- 🌱 I'm learning Red Hat OpenShift
+- 🌱 I'm learning Red Hat OpenShift Virtualization
 - ✉️ Reach out berniecamejo07 [at] gmail.com
 
 ## About me
-I lead a team of system engineers, administrators, and IT infrastructure operations specialists. My passion is in technical work, and being involved in the hands-on work, improving our DevOps practices and deliver more value to our business partners. My goal is to uplift our internal DevOps practices, and become a centre of excellence for cloud engineering and IT operations in our organisation. At work, I mainly use Linux, AWS, Docker, and Python.
+I'm an OpenShift Consultant with Red Hat focused on helping government customers to improve their DevOps practices, deliver more value to their partners, and implement platform engineering solutions using OpenShift. Previously, I lead a team of system engineers, administrators, and IT infrastructure operations specialists. 
+
+My passion is in technical work, and being involved in the hands-on work, improving our DevOps practices and deliver more value to our business partners. My goal is to uplift our internal DevOps practices, and become a centre of excellence for cloud engineering and IT operations in our organisation. At work, I mainly use RHEL, OpenShift, Docker, and Python.
 
 I'm [passionate and enjoy my work](https://bernieops.com/about) because tech always presents new opportunities to learn.
 
